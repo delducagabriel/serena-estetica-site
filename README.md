@@ -8,6 +8,22 @@ Este projeto é um case de portfólio. Ele demonstra um site comercial completo 
 
 ---
 
+## Preview do Site
+
+| Hero | Tratamentos |
+|---|---|
+| ![Hero](./docs/serena-img.png) | ![Tratamentos](./docs/serena-img02.png) |
+ 
+| Sobre / Depoimentos | Agendamento |
+|---|---|
+| ![Sobre](./docs/serena-img03.png) | ![Agendamento](./docs/serena-img04.png) |
+ 
+| Contato |
+|---|
+| ![Contato](./docs/serena-img05.png) |
+
+---
+
 ## Visão geral
 
 A proposta é apresentar uma clínica de estética com uma identidade visual sofisticada: branco e off-white como base, bege neutro como cor secundária e dourado em acentos. A navegação é feita por âncoras dentro de uma única página, com seções bem definidas e muito espaço em branco.
@@ -239,4 +255,6 @@ Os tratamentos podem ser editados em `src/data/treatments.ts` e os depoimentos e
 ## Licença
 
 Este projeto é disponibilizado como case de portfólio. Sinta-se livre para estudar, modificar e reutilizar a estrutura. As imagens são provenientes do Unsplash e estão sujeitas à [Unsplash License](https://unsplash.com/license).
+
+@delducagabriel
 
